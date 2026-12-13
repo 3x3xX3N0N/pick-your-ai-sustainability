@@ -264,16 +264,66 @@ class OperatingBudgetTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "evidence class"):
             BUDGET.calculate(self.document)
 
+    def test_new_evidence_classes_are_accepted_for_costs_and_host_fee_base(self):
+        self.fully_priced_synthetic()
+        self.document["parameters"]["selected_legal_path"] = "osc"
+        self.document["sources"].append({"id": "TEST-PROVENANCE"})
+        domain = self.cost("website_domain")
+        equipment = self.cost("mobile_equipment")
+        fee_input = self.document["host_fee_inputs"]
+        domain["monthly_cents"][0] = 123
+        equipment.update(amount_cents=456, month=1)
+        fee_input["monthly_base_cents"][0] = 1000
+        for evidence_class in ("published_price", "planning_assumption"):
+            with self.subTest(evidence_class=evidence_class):
+                for row in (domain, equipment, fee_input):
+                    row.update(evidence_class=evidence_class, source_refs=["TEST-PROVENANCE"])
+                costs = self.scenario()["monthly"][0]["cash_costs_cents"]
+                self.assertEqual(costs["website_domain"], 123)
+                self.assertEqual(costs["mobile_equipment"], 456)
+                self.assertEqual(costs["host_administration_fee"], 100)
+
+    def test_new_evidence_classes_require_nonblank_source_provenance(self):
+        self.fully_priced_synthetic()
+        self.document["sources"].append({"id": " \t "})
+        for location, row in (("website_domain", self.cost("website_domain")),
+                              ("host fee base", self.document["host_fee_inputs"])):
+            original = row.copy()
+            for evidence_class in ("published_price", "planning_assumption"):
+                for refs in ([], ["missing-source"], [" \t "]):
+                    with self.subTest(location=location, evidence_class=evidence_class, refs=refs):
+                        row.update(evidence_class=evidence_class, source_refs=refs)
+                        with self.assertRaisesRegex(ValueError, f"{location}: missing source provenance"):
+                            BUDGET.calculate(self.document)
+            row.update(original)
+
+    def test_unknown_evidence_classes_are_rejected(self):
+        self.fully_priced_synthetic()
+        for location, row in (("website_domain", self.cost("website_domain")),
+                              ("host fee base", self.document["host_fee_inputs"])):
+            with self.subTest(location=location):
+                row["evidence_class"] = "unknown_class"
+                with self.assertRaisesRegex(ValueError, f"{location}: unknown evidence class"):
+                    BUDGET.calculate(self.document)
+            row["evidence_class"] = "synthetic"
+
     def test_nonsynthetic_compute_needs_exact_upstream_scope_and_revision(self):
         row = self.cost("research_compute")
-        row.update(evidence_class="engineering_estimate", monthly_cents=[100] * 12)
-        with self.assertRaisesRegex(ValueError, "revision"):
-            BUDGET.calculate(self.document)
-        self.document["compute_handoff"]["source_revision"] = "a" * 40
-        with self.assertRaisesRegex(ValueError, "mapping"):
-            BUDGET.calculate(self.document)
-        self.document["compute_handoff"]["field_and_scope_mapping"] = "Synthetic test-only USD-cent field; research scope only"
-        self.assertEqual(self.scenario()["monthly"][0]["cash_costs_cents"]["research_compute"], 100)
+        handoff = self.document["compute_handoff"]
+        for evidence_class in ("engineering_estimate", "published_price", "planning_assumption"):
+            with self.subTest(evidence_class=evidence_class):
+                row.update(evidence_class=evidence_class, monthly_cents=[100] * 12)
+                handoff.update(source_revision=None, field_and_scope_mapping=None)
+                with self.assertRaisesRegex(ValueError, "revision"):
+                    BUDGET.calculate(self.document)
+                handoff["source_revision"] = "a" * 39
+                with self.assertRaisesRegex(ValueError, "revision"):
+                    BUDGET.calculate(self.document)
+                handoff["source_revision"] = "a" * 40
+                with self.assertRaisesRegex(ValueError, "mapping"):
+                    BUDGET.calculate(self.document)
+                handoff["field_and_scope_mapping"] = "Synthetic test-only USD-cent field; research scope only"
+                self.assertEqual(self.scenario()["monthly"][0]["cash_costs_cents"]["research_compute"], 100)
 
     def test_compute_mapping_requires_nonblank_text_not_truthiness(self):
         self.cost("research_compute").update(evidence_class="engineering_estimate", monthly_cents=[100] * 12)

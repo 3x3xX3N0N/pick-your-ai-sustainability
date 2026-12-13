@@ -92,6 +92,25 @@ twelve-month horizon. It never invents a purchase or filing date. An explicit
 known zero is allowed only with a declared evidence class; the supplied zero
 controls are synthetic tests, not statements about the project's expenses.
 
+### Evidence classes
+
+Cost inputs and the host fee base share the same evidence classes. Each
+`source_refs` list must contain at least one nonblank ID from `sources`, and
+every reference must resolve to a source.
+
+| Class | Evidence to record |
+| --- | --- |
+| `unmeasured` | The amount is unknown. Leave the value null. |
+| `engineering_estimate` | A technical estimate derived from a stated design, workload or resource model. |
+| `quote` | Pricing a vendor supplied for a specific request or scope. |
+| `published_price` | A current public list price. Record the public price URL and the date checked (`inspected_on`). The evidence establishes what the provider listed on that date. |
+| `planning_assumption` | A quantity or rate selected for a scenario. Document its basis in the referenced source and keep it in the planning inputs. Actual expenses are recorded separately. |
+| `synthetic` | A fabricated value for testing the calculation. |
+
+Independent review must accept the [#193 method change](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/193)
+before either new class is used for budget values. Grant applications use the
+frozen #20 inputs documented in the [grant application kit](grant-application-kit.md).
+
 [#21 owns the compute-demand model](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/21#issuecomment-6263808333).
 The [integration handoff](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/21#issuecomment-6267557657)
 requests its exact revision and field/unit/scope mapping. This calculator does
