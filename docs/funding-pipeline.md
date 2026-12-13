@@ -1,5 +1,7 @@
 # Funding and support pipeline
 
+**Branded copies:** [PDF, Word and web page](https://github.com/Pick-Your-AI/Knowledge-Base/tree/main/documents/funding-and-sponsorship/funding-pipeline)
+
 **Draft evidence snapshot, 2026-10-19.** 50 program/channel records retain dated source evidence and explicit access/qualification limits. Qualification, application, award, activation and reporting remain separate evidence states. This execution submitted no provider applications, sent no outreach and activated no provider accounts. Historical account, award and submission facts are Unknown.
 
 The canonical [opportunity register](../data/opportunities.json) contains program facts and three eligibility phases. The [pipeline data](../data/funding-pipeline.json) exposes research status alongside application and benefit states. Research completed or source facts checked never means funding acquired.
@@ -90,3 +92,7 @@ On signed main 6b292c6d1fc42975e639f1241d01a0cdcdafa78f, the selected projection
 ## Fiscal-host research acceptance
 
 The existing SFC, SPI and OSC [comparison](nonprofit/fiscal-sponsorship-comparison.md) has completed its research review. The three pipeline rows are `Done` for research and remain `Discovered` for opportunity stage. The [actual independent findings acceptance](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/14#issuecomment-6269526052) covers all eleven #14 criteria at `9e4e8b602b0c25b9f77b528a436644732bb6a448`. Original pending-review metadata is retained in the opportunity records’ history. Current award-mechanism findings and all 47 unrelated opportunity and pipeline rows remain unchanged. The register still contains 50 records: 32 `Discovered` and 18 `Verified`. Actual applicant qualification, legal determination, a host decision, applicable agreement, value, application, award, receipt and activation remain unestablished. No source observation date is refreshed by this receiving update.
+
+## Google and NSF receiving preparation — 2026-11-17
+
+The Google and NSF rows now match the proposed canonical receiving records, with In Progress research, retained Discovered stages, unchanged null scores/value and no application or award inferred. Google preserves a distinct, documented group/chapter route without treating fiscal sponsorship as eligibility. NSF actual applicant, PI and submitting-organization timezone remain Unknown. Those facts gate a future application; bounded research may be accepted with them unresolved. All 48 other projections and the total of 50 records are preserved. See [PR #153](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/pull/153) and [PR #159](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/pull/159) for the separately reviewed standalone artifacts.
