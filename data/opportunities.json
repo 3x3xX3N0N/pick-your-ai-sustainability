@@ -13265,9 +13265,6 @@
         "scope": "Current main register IDs/provider-program identities plus public standalone source documents; no historical aggregate register imported.",
         "canonical_match": "AWS-CLOUD-CREDIT-RESEARCH"
       },
-      "source_refs": [
-        "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/"
-      ],
       "eligibility_conditions": [
         "Accredited-institution faculty, research staff or graduate/postgraduate/PhD researcher; actual qualification Unknown.",
         "Official institution-issued email is required; the public FAQ read 2026-11-18 says non-institution-domain applications are not accepted.",
@@ -13281,6 +13278,12 @@
         ],
         "scope": "Public General Information FAQ read 2026-11-18: accredited-institution faculty/staff/graduate researchers; institution-issued email required and non-institution-domain applications not accepted; Greater China applications cannot currently be processed; AWS account number required. No child FAQ, authenticated form, actual applicant, account or award verified. Earlier 2026-11-17 child-page redirect and unrenewed-attribution history retained."
       },
+      "source_refs": [
+        "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
+        "https://pages.awscloud.com/aws-cloud-credit-for-research.html",
+        "https://aws.amazon.com/awscredits/",
+        "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/"
+      ],
       "public_source_terms_recheck_2026_11_18": {
         "sources": [
           "https://aws.amazon.com/awscredits/"
@@ -13367,6 +13370,8 @@
         "canonical_match": "SENTRY-OSS-SPONSORSHIP"
       },
       "source_refs": [
+        "https://sentry.io/for/open-source/",
+        "https://sentry.io/terms/",
         "https://sentry.io/pricing/",
         "https://sentry.io/for/good/",
         "https://sentry.io/privacy/",
@@ -13452,6 +13457,8 @@
         "canonical_match": "CROWDIN-OSS"
       },
       "source_refs": [
+        "https://crowdin.com/product/for-open-source",
+        "https://support.crowdin.com/terms/",
         "https://crowdin.com/pricing",
         "https://support.crowdin.com/privacy-policy/",
         "https://support.crowdin.com/downloading-translations/"
