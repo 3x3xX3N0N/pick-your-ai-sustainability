@@ -1,6 +1,6 @@
 # CES 2027: conversation card and sponsor-term checklist
 
-Issue [#190](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/190) (CES 2027 topic 15). Prepared 2026-12-01 from the [vendor neutrality and sponsorship ethics draft](../policies/vendor-neutrality-and-sponsorship-ethics-draft.md) ([#18](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/18)), the [individual and corporate support models draft](../funding/ethical-sponsorship-models-draft.md) ([#35](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/35)), the [sponsor benefits and renewal kit draft](../funding/sponsor-benefits-and-renewal-kit-draft.md) ([#37](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/37)) and the [workflow and authorization](../workflow-and-authorization.md) decision table ([#68](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/68)).
+Issue [#190](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/190) (CES 2027 topic 15). Prepared 2026-12-01 from the [vendor neutrality and sponsorship ethics draft](../policies/vendor-neutrality-and-sponsorship-ethics-draft.md) ([#18](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/18)), the [individual and corporate support models draft](../funding/ethical-sponsorship-models-draft.md) ([#35](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/35)), the [sponsor benefits and renewal kit draft](../funding/sponsor-benefits-and-renewal-kit-draft.md) ([#37](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/37)) and the [workflow and authorization](../workflow-and-authorization.md) decision table ([#68](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/68)). Updated 2026-12-15 for the public vendor-neutrality policy adopted on 2026-12-14 and linked from the project's public support page; [PR #223](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/pull/223) maps its eight commitments onto the ethics draft. Where this card and the adopted public wording differ, the public wording governs.
 
 **Status: draft for volunteer review.** It gives volunteers words for introductory conversations. It authorizes no outreach, offer, acceptance, acknowledgment or signature.
 
@@ -8,15 +8,16 @@ Issue [#190](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/
 
 ### What we are, accurately
 
-- Pick Your AI is a volunteer-run open-source project building publicly inspectable AI-selection software, reusable evidence and compatibility data, and native apps.
+- Pick Your AI is a volunteer project, being set up as a non-profit, building publicly inspectable AI-selection software, reusable evidence and compatibility data, and native apps.
 - Public services such as the leaderboard and the planner API are planned, not running. Previews use synthetic data.
-- The project has **no verified legal entity, fiscal host or charitable status** (the [entity baseline](../nonprofit/entity-baseline.md) records all three as Unknown). So nobody can receive money, give a tax receipt or sign anything for it today.
+- The project has **no verified legal entity, fiscal host or charitable status** (the [entity baseline](../nonprofit/entity-baseline.md) records all three as Unknown). The adopted policy says it can't accept money until a legal entity or fiscal host exists, so nobody can receive money, give a tax receipt or sign anything for it today.
 - Its research and decisions are public on GitHub.
 
 ### What volunteers can talk about
 
 - The kinds of support the project could use, from the [needs assessment](../funding/needs-assessment.md): cash for a defined public output, cloud or API credits for a bounded research workload ([#189](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/189)), test devices on loan, pro bono legal or accounting advice ([#187](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/187)) and mentorship.
-- The independence rule: **no support can buy rankings, results, placement, review rights or editorial control**, and unfavorable results get published too.
+- The independence rule: **no support can buy rankings, results, placement, review rights or editorial control**, listings are free whether or not anyone gives support, and unfavorable results get published too.
+- Disclosure: **every sponsor, loan and credit is disclosed publicly**, and next to any result the relationship could affect. Loans of test hardware are in writing, and lenders don't see or approve results before publication.
 - How follow-up works: interest is noted and brought back to the team, which follows up through its approval process.
 
 ### What volunteers can't do
@@ -28,7 +29,7 @@ Issue [#190](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/
 
 ### Suggested words
 
-- **Opening:** "Pick Your AI is a volunteer open-source project that helps people choose AI tools using public, checkable evidence. We don't have a verified legal entity or fiscal host yet, so we can't take money or sign anything here. I'd be glad to note what you have in mind and bring it back to the team."
+- **Opening:** "Pick Your AI is a volunteer project, being set up as a non-profit, that helps people choose AI tools using public, checkable evidence. Until we have a legal entity or fiscal host, we can't take money or sign anything. I'd be glad to note what you have in mind and bring it back to the team."
 - **Asked about rankings or reviews:** "Support can't buy placement, rankings or a look at results before they're published. Our evaluations stay independent, and we publish what we find either way."
 - **Asked for a tax receipt:** "We can't offer a tax-deductible receipt; we don't have charitable status or a host."
 - **Asked who decides:** "An authorized approver, through our written approval process. I'll pass on what you've told me."
@@ -39,7 +40,8 @@ Issue [#190](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/
 | --- | --- |
 | Acknowledgment | Factual acknowledgment of actual support only, after an approved statement exists. It is separate from any product recommendation. |
 | Branding | No logo use, naming rights or joint marketing without separate written approval. |
-| Disclosure | A volunteer who works for, holds an interest in or has received anything from the organization discloses it and steps back from that conversation's follow-up. |
+| Sponsor disclosure | Every sponsor, loan and credit is disclosed publicly and next to any result it could affect. Say so before any support is discussed. |
+| Volunteer conflicts | A volunteer who works for, holds an interest in or has received anything from the organization discloses it and steps back from that conversation's follow-up. |
 | Decision roles | The volunteer records interest. An independent reviewer checks the terms below. The approver and any signer are the roles named in the [authorization workflow](../workflow-and-authorization.md); none of them is decided at CES. |
 
 ## Sponsor-term checklist

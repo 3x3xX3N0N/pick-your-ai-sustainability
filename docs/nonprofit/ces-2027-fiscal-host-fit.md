@@ -51,7 +51,7 @@ A lower headline rate doesn't by itself mean lower total cost: processor charges
 6. **Restricted funds and reporting.** Cadence, evidence and what happens to unspent restricted money.
 7. **Money received personally.** On the community route, income and self-employment tax on money a person receives is Unknown in the plan.
 
-The register's pro bono routes don't cover these yet: [Taproot](../../data/opportunities.json) is conditionally eligible only after a recognized qualifying arrangement exists, and the [Software Freedom Law Center](../../data/opportunities.json) route has a public contact channel with Unknown capacity. The fuller pro bono screen in [#65](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/65) ([#161](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/pull/161)) is still under review.
+The register's pro bono routes don't cover these yet: [Taproot](../../data/opportunities.json) is conditionally eligible only after a recognized qualifying arrangement exists, and the [Software Freedom Law Center](../../data/opportunities.json) route has a public contact channel with Unknown capacity. The fuller [pro bono screen](../../research/partnerships/pro-bono-support.md) for [#65](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/65) merged in [#161](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/pull/161) on 2026-12-08. It still records each route's admission and capacity as Unknown, so the open questions are unchanged: the nexus facts, a qualified reviewer, and whether an actual host or adviser will admit the project and has capacity.
 
 ## Unsent question list for a prospective adviser
 
