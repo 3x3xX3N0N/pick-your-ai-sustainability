@@ -4,7 +4,9 @@
 
 Issue: [E01-08 / #18](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/18). Prepared and official sources inspected **2026-10-19 UTC**.
 
-**Status: proposed policy for independent review. Organizational adoption, legal advice, actual agreements and individual action approvals remain separate.** The recommendation is to accept this researched draft as the input to the support-model and benefits work, then resolve the adoption record below. Its proposed requirements do not claim that existing production systems already enforce them.
+**Status: proposed policy for independent review; public vendor-neutrality subset adopted 2026-12-14.** Organizational legal/counsel review, broader governance adoption, actual agreements and individual action approvals remain separate. The recommendation is to accept this researched draft as the input to the support-model and benefits work, then resolve the remaining governance items below. Its proposed requirements do not claim that existing production systems already enforce them.
+
+> **Dated status note (inspected 2026-12-15 UTC):** Pick Your AI published and adopted a one-page [Vendor-neutrality policy (PDF)](https://crm.pickyour.ai/asset/ded6ea6d-82c1-443e-8f27-13fcf208baf0) (`pick-your-ai-neutrality-policy.pdf`, headed *"ADOPTED DECEMBER 14, 2026"*), linked from the [public support page](https://crm.pickyour.ai/support) and recorded on the CRM launch checklist in [internal-discussion#67](https://github.com/Pick-Your-AI/internal-discussion/issues/67#issuecomment-7710789847) (ticked `2026-12-14 18:59 UTC`). The adopted public wording governs the eight public commitments listed in section 10 whenever its wording and this proposal differ. The broader conflict-disclosure and recusal procedure, exception rules, clause-level review workflow and organizational governance items in this document remain **Proposed** unless explicitly marked adopted below.
 
 ## 1. Purpose, scope and governing boundaries
 
@@ -14,7 +16,7 @@ The [original ethics draft](../sponsorship-ethics-draft.md) is preserved as hist
 
 Existing project engineering authorization continues to cover its actual scope, including research, implementation, review and authorized repository publication. This draft introduces no repeat permission request for that work. External statements, acceptance of support, accounts, agreements, activation and financial actions use an already valid concrete authorization where it covers the action. Missing corporate or financial facts constrain the particular representation or commitment that needs them.
 
-The clauses in sections 2–7 are **proposed requirements**. “Must” describes the proposal, not an adopted organization policy. No missing officer, counsel, reviewer, custodian or sponsor liaison is appointed here.
+Except for the public commitments adopted on 2026-12-14 (see section 10), the procedural clauses in sections 2–7 are **proposed requirements**. “Must” describes the proposal, not an adopted organizational governance or legal mandate. No missing officer, counsel, reviewer, custodian or sponsor liaison is appointed here.
 
 ## 2. Independence that support cannot purchase
 
@@ -148,7 +150,27 @@ Relevant immutable inputs are the [needs baseline](https://github.com/Pick-Your-
 
 ## 10. Adoption decisions and counsel-review checklist
 
-A source/method reviewer may accept this researched proposal while actual adoption remains pending. Use a separate adoption record containing the exact policy revision, actual adopting authority and mandate, governing jurisdiction/entity or host, decision/date, effective scope, approved exceptions or required changes, review evidence and communication/implementation plan. Every unsupplied field is **Unknown** or **Unassigned**, not an appointment by this document.
+### Public adoption record (2026-12-14) vs. remaining proposals
+
+The public [Vendor-neutrality policy PDF](https://crm.pickyour.ai/asset/ded6ea6d-82c1-443e-8f27-13fcf208baf0) (inspected **2026-12-15 UTC**; linked from [crm.pickyour.ai/support](https://crm.pickyour.ai/support) and recorded as ticked on `2026-12-14 18:59 UTC` in [internal-discussion#67](https://github.com/Pick-Your-AI/internal-discussion/issues/67#issuecomment-7710789847)) establishes eight adopted public commitments and an interim money-acceptance boundary. Where the adopted public wording and this draft differ, the public wording governs. Items in this proposal beyond that public PDF remain **Proposed** or **Unknown** pending formal entity/counsel resolution below:
+
+| Item / commitment (inspected 2026-12-15 UTC) | Proposal coverage | Evidenced status |
+| --- | --- | --- |
+| 1. **Money never changes results:** sponsorship, loans, credits and commissions never input into eligibility, scoring or ranking. | Section 2 | **Adopted publicly (2026-12-14)** |
+| 2. **No paid placement:** nobody can pay for a listing, higher position or better verdict; any sponsor thanks appear in a separate, labelled space outside results. | Sections 2, 3 (acknowledgment & commercial sponsorship) | **Adopted publicly (2026-12-14)** |
+| 3. **Listings are free:** listings never depend on support, and declining support never affects one. | Section 2 | **Adopted publicly (2026-12-14)** |
+| 4. **Disclose every sponsor, loan and credit:** disclosed publicly and next to any result the relationship could affect. | Section 6 | **Adopted publicly (2026-12-14)** |
+| 5. **Loans are in writing:** written custody/return terms for borrowed test hardware; lenders do not review or approve results before publication. | Sections 3 (equipment loan row), 5 (publication/portability/return boundaries) | **Adopted publicly (2026-12-14)** |
+| 6. **Explain rankings:** publish main ranking factors and weights, linked from results. | Section 2 (selection basis, protocol and limitations) | **Adopted publicly (2026-12-14)** |
+| 7. **Referral links are labelled:** any referral links are labelled, and a view without them is free for everyone with the same results and order. | Sections 3 (affiliate/referral row), 6 (proximity disclosure) | **Adopted publicly (2026-12-14)** |
+| 8. **Keep records behind rankings:** retain inputs, sources and changes so reviewers can verify support made no difference. | Sections 2, 6, 7 (research/audit records) | **Adopted publicly (2026-12-14)** |
+| **Interim money boundary:** volunteer project being set up as a non-profit; cannot accept money until a legal entity or fiscal host exists. | Sections 1, 8 | **Adopted publicly (2026-12-14)** |
+| Conflict disclosure, recusal, disinterested reviewer assignment and alternative comparison (steps 1–8). | Section 4 | **Proposed** (not in public PDF) |
+| Transaction exception rules and policy-amendment boundary. | Section 4 (final paragraph) | **Proposed** (not in public PDF) |
+| Clause-level intake checklist, nonperformance remedies, private evidence custody, valuation & effort rules. | Sections 5, 6 (custody rules), 7 | **Proposed** (authorization governed separately by [authorization procedure](../workflow-and-authorization.md)) |
+| Formal organizational adoption-record fields (adopting authority/mandate, legal entity/host, jurisdiction, counsel sign-off, exception log, existing-agreement transition). | Section 10 checklist below | **Unknown / Pending** (public PDF and CRM tick do not supply legal-entity or counsel sign-off) |
+
+A source/method reviewer may accept this researched proposal while organizational governance adoption remains pending. Use a separate adoption record containing the exact policy revision, actual adopting authority and mandate, governing jurisdiction/entity or host, decision/date, effective scope, approved exceptions or required changes, review evidence and communication/implementation plan. Every unsupplied field is **Unknown** or **Unassigned**, not an appointment by this document.
 
 Before representing the policy as adopted, resolve the following with the actual competent parties:
 
