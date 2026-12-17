@@ -92,6 +92,6 @@ Two grant briefs merged on 2026-12-08 have deadlines before CES (2027-01-06). Th
 
 ## Limits
 
-- Register records were verified on 2026-10-19 and several are being refreshed in open PRs ([#164](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/pull/164), [#173](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/pull/173), [#183](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/pull/183)). Recheck each program's page before any action.
+- Register records were verified on 2026-10-19 and several have been or are being refreshed ([#164](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/pull/164), merged 2026-12-12; open: [#173](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/pull/173), [#183](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/pull/183)). Recheck each program's page before any action.
 - Plan figures are expected-scenario costs from a draft under review, not quotes.
 - Eligibility for all three prospects is **Unknown** in the register. Ranking is by how concrete the program and the fit are, not by a predicted award.
