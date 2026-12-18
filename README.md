@@ -78,11 +78,13 @@ These artifacts are drafts for review. Their existence does not close the owning
 - [Exemption filing and recurring compliance assessment](docs/nonprofit/exemption-compliance-assessment.md)
 - [Education/accessibility funding screen](docs/research/education-accessibility-funding-screen.md) — independently accepted public findings; applicant, PI, host, invitation and action limits remain unresolved
 - [Fiscal sponsorship and hosting comparison](docs/nonprofit/fiscal-sponsorship-comparison.md)
+- CES 2027 preparation: [Nevada and Ohio jurisdiction brief](docs/nonprofit/ces-2027-jurisdiction-brief.md), [founding board, decision rights and asset stewardship packet](docs/nonprofit/ces-2027-board-and-stewardship-packet.md), [fiscal hosting fit and adviser questions](docs/nonprofit/ces-2027-fiscal-host-fit.md), [funding prospects](docs/funding/ces-2027-funding-prospects.md), [conversation card and sponsor-term checklist](docs/sponsorship/ces-2027-conversation-card.md) and [in-kind compute matched to a pinned workload](research/compute/ces-2027-in-kind-match.md)
 - [Opportunity evidence register](data/README.md)
 - [Funding pipeline](docs/funding-pipeline.md)
 - [Dependency register](docs/dependency-register.md)
 - [Budget assumption data](data/budget-assumptions.json)
 - [Twelve-month operating budget](docs/funding/operating-budget.md) and [scenario data](data/budget/operating-budget.json)
+- [Three-year tiered funding plan](docs/funding/tiered-funding-plan.md), [tier data](data/budget/tiered-funding-plan.json), [summary CSV](data/budget/tiered-funding-plan-summary.csv) and [line-item CSV](data/budget/tiered-funding-plan-lines.csv) — draft proposal; no tier, route, state or role is adopted
 - [Research freshness register](docs/research-freshness-register.md)
 - [GitHub developer and security baseline](research/tooling/github-baseline.md)
 - [OpenAI Researcher Access qualification and proposed study](research/compute/openai-researcher-access.md)
