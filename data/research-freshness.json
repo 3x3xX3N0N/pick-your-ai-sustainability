@@ -2,7 +2,7 @@
   "schema_version": "sustainability-freshness/v1",
   "status": "Draft source and endpoint tracking register; dates reflect actual evidence, not inferred form review",
   "prepared_on": "2026-10-19",
-  "source_count": 535,
+  "source_count": 537,
   "records_count": 65,
   "sources": [
     {
@@ -11210,7 +11210,8 @@
         "governing_source_evidence"
       ],
       "provenance": [
-        "Public-source research performed for this receiving batch on 2026-11-17; no authenticated access or service use."
+        "https://github.com/Pick-Your-AI/pick-your-ai-sustainability/blob/1d90126f8e9b87b0e8de0889a5abf5d81326a0ed/research/partnerships/mentorship-volunteers.md",
+        "Attributed dated standalone observation; no new provider read by this receiving reconciliation."
       ]
     },
     {
@@ -11232,7 +11233,8 @@
         "governing_source_evidence"
       ],
       "provenance": [
-        "Public-source research performed for this receiving batch on 2026-11-17; no authenticated access or service use."
+        "https://github.com/Pick-Your-AI/pick-your-ai-sustainability/blob/1d90126f8e9b87b0e8de0889a5abf5d81326a0ed/research/partnerships/mentorship-volunteers.md",
+        "Attributed dated standalone observation; no new provider read by this receiving reconciliation."
       ]
     },
     {
@@ -11254,7 +11256,8 @@
         "governing_source_evidence"
       ],
       "provenance": [
-        "Public-source research performed for this receiving batch on 2026-11-17; no authenticated access or service use."
+        "https://github.com/Pick-Your-AI/pick-your-ai-sustainability/blob/1d90126f8e9b87b0e8de0889a5abf5d81326a0ed/research/partnerships/mentorship-volunteers.md",
+        "Attributed dated standalone observation; no new provider read by this receiving reconciliation."
       ]
     },
     {
@@ -11271,12 +11274,27 @@
         "Before any application, agreement, activation or current qualification claim",
         "Changed terms, intake, redirects or contradictory evidence"
       ],
-      "state": "Dated public-source observation; independent receiving acceptance pending",
+      "state": "Historical 2026-10-19 observation; redirected on 2026-12-21 to Oct 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) — requalification on successor docs pending",
       "source_roles": [
         "governing_source_evidence"
       ],
       "provenance": [
         "https://github.com/Pick-Your-AI/pick-your-ai-sustainability/blob/1d90126f8e9b87b0e8de0889a5abf5d81326a0ed/research/partnerships/mentorship-volunteers.md"
+      ],
+      "freshness_review_observations": [
+        {
+          "observed_at": "2026-12-21",
+          "access_date": "2026-12-21",
+          "url": "https://docs.linuxfoundation.org/lfx/mentorship/administrators/enroll-your-program",
+          "http_status": 200,
+          "final_url": "https://docs.linuxfoundation.org/lfx/mentorship",
+          "redirect_observed": true,
+          "outcome": "migrated-redirect",
+          "content_observation": "Legacy LFX mentorship documentation path redirects to the October 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) pointing to https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship.",
+          "claim_verified": false,
+          "successful_check_date": null,
+          "next_action": "Requalify LFX-MENTORSHIP-HOST claims against https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship."
+        }
       ]
     },
     {
@@ -11293,12 +11311,27 @@
         "Before any application, agreement, activation or current qualification claim",
         "Changed terms, intake, redirects or contradictory evidence"
       ],
-      "state": "Dated public-source observation; independent receiving acceptance pending",
+      "state": "Historical 2026-10-19 observation; redirected on 2026-12-21 to Oct 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) — requalification on successor docs pending",
       "source_roles": [
         "governing_source_evidence"
       ],
       "provenance": [
         "https://github.com/Pick-Your-AI/pick-your-ai-sustainability/blob/1d90126f8e9b87b0e8de0889a5abf5d81326a0ed/research/partnerships/mentorship-volunteers.md"
+      ],
+      "freshness_review_observations": [
+        {
+          "observed_at": "2026-12-21",
+          "access_date": "2026-12-21",
+          "url": "https://docs.linuxfoundation.org/lfx/mentorship/administrators/open-close-mentorship-applications",
+          "http_status": 200,
+          "final_url": "https://docs.linuxfoundation.org/lfx/mentorship",
+          "redirect_observed": true,
+          "outcome": "migrated-redirect",
+          "content_observation": "Legacy LFX mentorship documentation path redirects to the October 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) pointing to https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship.",
+          "claim_verified": false,
+          "successful_check_date": null,
+          "next_action": "Requalify LFX-MENTORSHIP-HOST claims against https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship."
+        }
       ]
     },
     {
@@ -12619,13 +12652,28 @@
         "Before any application, agreement, activation or current qualification claim",
         "Changed terms, intake, redirects or contradictory evidence"
       ],
-      "state": "Historical dated public-source observation; independent receiving acceptance pending",
+      "state": "Historical 2026-10-19 observation; redirected on 2026-12-21 to Oct 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) — requalification on successor docs pending",
       "source_roles": [
         "governing_source_evidence"
       ],
       "provenance": [
         "https://github.com/Pick-Your-AI/pick-your-ai-sustainability/blob/1d90126f8e9b87b0e8de0889a5abf5d81326a0ed/research/partnerships/mentorship-volunteers.md",
         "Attributed dated standalone observation; no new provider read by this receiving reconciliation."
+      ],
+      "freshness_review_observations": [
+        {
+          "observed_at": "2026-12-21",
+          "access_date": "2026-12-21",
+          "url": "https://docs.linuxfoundation.org/lfx/mentorship/administrators",
+          "http_status": 200,
+          "final_url": "https://docs.linuxfoundation.org/lfx/mentorship",
+          "redirect_observed": true,
+          "outcome": "migrated-redirect",
+          "content_observation": "Legacy LFX mentorship documentation path redirects to the October 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) pointing to https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship.",
+          "claim_verified": false,
+          "successful_check_date": null,
+          "next_action": "Requalify LFX-MENTORSHIP-HOST claims against https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship."
+        }
       ]
     },
     {
@@ -12642,13 +12690,28 @@
         "Before any application, agreement, activation or current qualification claim",
         "Changed terms, intake, redirects or contradictory evidence"
       ],
-      "state": "Historical dated public-source observation; independent receiving acceptance pending",
+      "state": "Historical 2026-10-19 observation; redirected on 2026-12-21 to Oct 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) — requalification on successor docs pending",
       "source_roles": [
         "governing_source_evidence"
       ],
       "provenance": [
         "https://github.com/Pick-Your-AI/pick-your-ai-sustainability/blob/1d90126f8e9b87b0e8de0889a5abf5d81326a0ed/research/partnerships/mentorship-volunteers.md",
         "Attributed dated standalone observation; no new provider read by this receiving reconciliation."
+      ],
+      "freshness_review_observations": [
+        {
+          "observed_at": "2026-12-21",
+          "access_date": "2026-12-21",
+          "url": "https://docs.linuxfoundation.org/lfx/mentorship/mentors",
+          "http_status": 200,
+          "final_url": "https://docs.linuxfoundation.org/lfx/mentorship",
+          "redirect_observed": true,
+          "outcome": "migrated-redirect",
+          "content_observation": "Legacy LFX mentorship documentation path redirects to the October 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) pointing to https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship.",
+          "claim_verified": false,
+          "successful_check_date": null,
+          "next_action": "Requalify LFX-MENTORSHIP-HOST claims against https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship."
+        }
       ]
     },
     {
@@ -12665,13 +12728,28 @@
         "Before any application, agreement, activation or current qualification claim",
         "Changed terms, intake, redirects or contradictory evidence"
       ],
-      "state": "Historical dated public-source observation; independent receiving acceptance pending",
+      "state": "Historical 2026-10-19 observation; redirected on 2026-12-21 to Oct 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) — requalification on successor docs pending",
       "source_roles": [
         "governing_source_evidence"
       ],
       "provenance": [
         "https://github.com/Pick-Your-AI/pick-your-ai-sustainability/blob/1d90126f8e9b87b0e8de0889a5abf5d81326a0ed/research/partnerships/mentorship-volunteers.md",
         "Attributed dated standalone observation; no new provider read by this receiving reconciliation."
+      ],
+      "freshness_review_observations": [
+        {
+          "observed_at": "2026-12-21",
+          "access_date": "2026-12-21",
+          "url": "https://docs.linuxfoundation.org/lfx/mentorship/mentee-guide/am-i-eligible",
+          "http_status": 200,
+          "final_url": "https://docs.linuxfoundation.org/lfx/mentorship",
+          "redirect_observed": true,
+          "outcome": "migrated-redirect",
+          "content_observation": "Legacy LFX mentorship documentation path redirects to the October 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) pointing to https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship.",
+          "claim_verified": false,
+          "successful_check_date": null,
+          "next_action": "Requalify LFX-MENTORSHIP-HOST claims against https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship."
+        }
       ]
     },
     {
@@ -12688,13 +12766,28 @@
         "Before any application, agreement, activation or current qualification claim",
         "Changed terms, intake, redirects or contradictory evidence"
       ],
-      "state": "Historical dated public-source observation; independent receiving acceptance pending",
+      "state": "Historical 2026-10-19 observation; redirected on 2026-12-21 to Oct 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) — requalification on successor docs pending",
       "source_roles": [
         "governing_source_evidence"
       ],
       "provenance": [
         "https://github.com/Pick-Your-AI/pick-your-ai-sustainability/blob/1d90126f8e9b87b0e8de0889a5abf5d81326a0ed/research/partnerships/mentorship-volunteers.md",
         "Attributed dated standalone observation; no new provider read by this receiving reconciliation."
+      ],
+      "freshness_review_observations": [
+        {
+          "observed_at": "2026-12-21",
+          "access_date": "2026-12-21",
+          "url": "https://docs.linuxfoundation.org/lfx/mentorship/mentor-guide/mentorship-faqs",
+          "http_status": 200,
+          "final_url": "https://docs.linuxfoundation.org/lfx/mentorship",
+          "redirect_observed": true,
+          "outcome": "migrated-redirect",
+          "content_observation": "Legacy LFX mentorship documentation path redirects to the October 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) pointing to https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship.",
+          "claim_verified": false,
+          "successful_check_date": null,
+          "next_action": "Requalify LFX-MENTORSHIP-HOST claims against https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship."
+        }
       ]
     },
     {
@@ -12711,13 +12804,28 @@
         "Before any application, agreement, activation or current qualification claim",
         "Changed terms, intake, redirects or contradictory evidence"
       ],
-      "state": "Historical dated public-source observation; independent receiving acceptance pending",
+      "state": "Historical 2026-10-19 observation; redirected on 2026-12-21 to Oct 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) — requalification on successor docs pending",
       "source_roles": [
         "governing_source_evidence"
       ],
       "provenance": [
         "https://github.com/Pick-Your-AI/pick-your-ai-sustainability/blob/1d90126f8e9b87b0e8de0889a5abf5d81326a0ed/research/partnerships/mentorship-volunteers.md",
         "Attributed dated standalone observation; no new provider read by this receiving reconciliation."
+      ],
+      "freshness_review_observations": [
+        {
+          "observed_at": "2026-12-21",
+          "access_date": "2026-12-21",
+          "url": "https://docs.linuxfoundation.org/lfx/mentorship/standards-of-excellence",
+          "http_status": 200,
+          "final_url": "https://docs.linuxfoundation.org/lfx/mentorship",
+          "redirect_observed": true,
+          "outcome": "migrated-redirect",
+          "content_observation": "Legacy LFX mentorship documentation path redirects to the October 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) pointing to https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship.",
+          "claim_verified": false,
+          "successful_check_date": null,
+          "next_action": "Requalify LFX-MENTORSHIP-HOST claims against https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship."
+        }
       ]
     },
     {
@@ -12780,13 +12888,28 @@
         "Before any application, agreement, activation or current qualification claim",
         "Changed terms, intake, redirects or contradictory evidence"
       ],
-      "state": "Historical dated public-source observation; independent receiving acceptance pending",
+      "state": "Historical 2026-10-19 observation; redirected on 2026-12-21 to Oct 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) — requalification on successor docs pending",
       "source_roles": [
         "governing_source_evidence"
       ],
       "provenance": [
         "https://github.com/Pick-Your-AI/pick-your-ai-sustainability/blob/1d90126f8e9b87b0e8de0889a5abf5d81326a0ed/research/partnerships/mentorship-volunteers.md",
         "Attributed dated standalone observation; no new provider read by this receiving reconciliation."
+      ],
+      "freshness_review_observations": [
+        {
+          "observed_at": "2026-12-21",
+          "access_date": "2026-12-21",
+          "url": "https://docs.linuxfoundation.org/lfx/mentorship/mentee-guide/code-of-conduct",
+          "http_status": 200,
+          "final_url": "https://docs.linuxfoundation.org/lfx/mentorship",
+          "redirect_observed": true,
+          "outcome": "migrated-redirect",
+          "content_observation": "Legacy LFX mentorship documentation path redirects to the October 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship) pointing to https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship.",
+          "claim_verified": false,
+          "successful_check_date": null,
+          "next_action": "Requalify LFX-MENTORSHIP-HOST claims against https://mentorship.linuxfoundation.org/docs and https://app.lfx.dev/docs/mentorship."
+        }
       ]
     },
     {
@@ -12810,6 +12933,53 @@
       "provenance": [
         "https://github.com/Pick-Your-AI/pick-your-ai-sustainability/blob/1d90126f8e9b87b0e8de0889a5abf5d81326a0ed/research/partnerships/mentorship-volunteers.md",
         "Attributed dated standalone observation; no new provider read by this receiving reconciliation."
+      ]
+    },
+    {
+      "url": "https://mentorship.linuxfoundation.org/docs",
+      "last_verified": null,
+      "last_attempted": "2026-12-21",
+      "verification_scope": "Successor LFX Mentorship documentation hub linked from the October 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship). Reachability check on 2026-12-21 returned HTTP 200; claim-level content requalification has not yet been performed.",
+      "opportunity_ids": [
+        "LFX-MENTORSHIP-HOST"
+      ],
+      "next_verification_date": null,
+      "triggers": [
+        "Monthly research review",
+        "Before any application, agreement, activation or current qualification claim",
+        "Changed terms, intake, redirects or contradictory evidence"
+      ],
+      "state": "Not Verified; successor documentation hub reachable (HTTP 200 on 2026-12-21) — content requalification pending",
+      "source_roles": [
+        "program_endpoint",
+        "unverified_research_endpoint"
+      ],
+      "provenance": [
+        "https://docs.linuxfoundation.org/lfx/mentorship",
+        "Dated reachability/migration check on 2026-12-21 only; no claim verification performed."
+      ]
+    },
+    {
+      "url": "https://app.lfx.dev/docs/mentorship",
+      "last_verified": null,
+      "last_attempted": "2026-12-21",
+      "verification_scope": "Successor LFX Mentorship platform documentation hub linked from the October 27, 2026 migration stub (https://docs.linuxfoundation.org/lfx/mentorship). Reachability check on 2026-12-21 returned HTTP 200; claim-level content requalification has not yet been performed.",
+      "opportunity_ids": [
+        "LFX-MENTORSHIP-HOST"
+      ],
+      "next_verification_date": null,
+      "triggers": [
+        "Monthly research review",
+        "Before any application, agreement, activation or current qualification claim",
+        "Changed terms, intake, redirects or contradictory evidence"
+      ],
+      "state": "Not Verified; successor documentation hub reachable (HTTP 200 on 2026-12-21) — content requalification pending",
+      "source_roles": [
+        "unverified_research_endpoint"
+      ],
+      "provenance": [
+        "https://docs.linuxfoundation.org/lfx/mentorship",
+        "Dated reachability/migration check on 2026-12-21 only; no claim verification performed."
       ]
     },
     {
@@ -13095,7 +13265,7 @@
     "Current known deadlines never establish a next internal due date.",
     "Monthly review describes the operating procedure; no schedule has been installed."
   ],
-  "source_evidence_url_count": 504,
+  "source_evidence_url_count": 506,
   "check_policy": {
     "interval_hours": 6,
     "authorized_on": "2026-10-22",
