@@ -2,7 +2,7 @@
 
 **Branded copies:** [PDF, Word and web page](https://github.com/Pick-Your-AI/Knowledge-Base/tree/main/documents/policies/vendor-neutrality-and-sponsorship-ethics-draft)
 
-Issue: [E01-08 / #18](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/18). Prepared and official sources inspected **2026-10-19 UTC**.
+Issue: [E01-08 / #18](https://github.com/Pick-Your-AI/pick-your-ai-sustainability/issues/18). Prepared and official sources inspected **2026-10-19 UTC** (`S1`–`S6`) and **2026-12-15 UTC** (`S7`).
 
 **Status: proposed policy for independent review; public vendor-neutrality commitments published 2026-12-14.** Organizational legal/counsel review, broader governance adoption, actual agreements and individual action approvals remain separate. The recommendation is to accept this researched draft as the input to the support-model and benefits work, then resolve the remaining governance items below. Its proposed requirements do not claim that existing production systems already enforce them.
 
