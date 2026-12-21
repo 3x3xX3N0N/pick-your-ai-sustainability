@@ -16,7 +16,7 @@ The [original ethics draft](../sponsorship-ethics-draft.md) is preserved as hist
 
 Existing project engineering authorization continues to cover its actual scope, including research, implementation, review and authorized repository publication. This draft introduces no repeat permission request for that work. External statements, acceptance of support, accounts, agreements, activation and financial actions use an already valid concrete authorization where it covers the action. Missing corporate or financial facts constrain the particular representation or commitment that needs them.
 
-Except for the public commitments adopted on 2026-12-14 (see section 10), the procedural clauses in sections 2–7 are **proposed requirements**. “Must” describes the proposal, not an adopted organizational governance or legal mandate. No missing officer, counsel, reviewer, custodian or sponsor liaison is appointed here.
+Except for the public commitments published on 2026-12-14 (see section 10), the procedural clauses in sections 2–7 are **proposed requirements**. “Must” describes the proposal, not an adopted organizational governance or legal mandate. No missing officer, counsel, reviewer, custodian or sponsor liaison is appointed here.
 
 ## 2. Independence that support cannot purchase
 
@@ -80,7 +80,7 @@ The review record must preserve the actual clause/reference, applicable version/
 | Permitted use and restrictions | Match the exact resource, beneficiary, geography and use to a canonical need. Reject requirements to misstate eligibility, evade terms or divert restricted support to an unrelated purpose. |
 | Reporting and deliverables | Identify the actual recipient, output, cadence or event trigger, due-date precision, allowed evidence and feasible owner role. Publish only supported outcomes. A report must allow truthful failure, partial completion and limitations. |
 | Branding and naming | Check name/logo license, placement, duration, removal and permitted language. A badge must not imply that a sponsor approved an evaluation or that the project endorses a provider. Naming rights and joint marketing need separate explicit scope. |
-| Publication, benchmarks and IP | Identify rights in methods, code, data and results; factual/security/confidentiality review, if any, must have a bounded purpose and feasible end. Under public commitment 5 (section 10), lender or sponsor pre-publication review of results is excluded. No sponsor veto, outcome-conditioned publication, indefinite delay or transfer of unrelated rights. Preserve lawful privacy/security handling and existing source-use limits. |
+| Publication, benchmarks and IP | Identify rights in methods, code, data and results; any bounded factual, security or confidentiality review must be performed by an independent reviewer (not a lender or sponsor) with a feasible end. Under public commitment 5 (section 10), lender pre-publication review or approval of results is excluded, and section 2 of this proposal excludes sponsor pre-publication veto or approval. No sponsor veto, outcome-conditioned publication, indefinite delay or transfer of unrelated rights. Preserve lawful privacy/security handling and existing source-use limits. |
 | Confidentiality and privacy | Identify the data categories actually needed, parties with access, retention, processing/transfer and lawful disclosure constraints. No donor access to private users, prompts, account data or unpublished security reports as a sponsorship benefit. |
 | Portability and operational control | Identify actual owner/admin/custodian rights, export formats, source/artifact availability, migration dependencies and a feasible continuation or shutdown path. Do not promise transfer rights the provider does not grant. |
 | Renewal and expiry | Record actual term, deadline/timezone or event trigger, notice period, residual data/benefit treatment and changed terms. Revalidate continuing need and authority. A calendar reminder is not an approved renewal. |
@@ -131,7 +131,7 @@ All benefit classes in section 3 may be researched under each route. Actual perm
 
 ## 9. Current sources and inspection limits
 
-The primary sources below were opened on **2026-10-19**. These are bounded public-document observations, not private administrative verification, legal representation, eligibility approval or a claim that any offer has been made. Recheck the governing version and arrangement-specific terms before relying on them for a real action.
+The primary sources below were opened on **2026-10-19** (`S1`–`S6`) and **2026-12-15 UTC** (`S7`). These are bounded public-document observations, not private administrative verification, legal representation, eligibility approval or a claim that any offer has been made. Recheck the governing version and arrangement-specific terms before relying on them for a real action.
 
 | ID | Primary official source and inspected finding |
 | --- | --- |
@@ -172,6 +172,8 @@ The public [Vendor-neutrality policy PDF](https://crm.pickyour.ai/asset/ded6ea6d
 | Formal organizational adoption-record fields (adopting authority/mandate, legal entity/host, jurisdiction, counsel sign-off, exception log, existing-agreement transition). | Section 10 checklist below | **Unknown / Pending** (public PDF and internal launch note do not supply legal-entity or counsel sign-off) |
 
 A source/method reviewer may accept this researched proposal while organizational governance adoption remains pending. Use a separate adoption record containing the exact policy revision, actual adopting authority and mandate, governing jurisdiction/entity or host, decision/date, effective scope, approved exceptions or required changes, review evidence and communication/implementation plan. Every unsupplied field is **Unknown** or **Unassigned**, not an appointment by this document.
+
+### Organizational governance adoption checklist
 
 Before representing the remaining proposals, or organizational/legal adoption, as adopted, resolve the following with the actual competent parties:
 
