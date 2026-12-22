@@ -5,7 +5,9 @@ General research, not legal or tax advice. Date checked for web sources: 2026-12
 
 How to read an item: `[type]` item, then suggested owner, why it matters, and a source where there is one. File names refer to documents in this repository. Each item sits in one group, chosen by topic; many touch a second group through the suggested owner. Item numbers are stable identifiers, so a removed item leaves a gap.
 
-Total: 239 items.
+**Contacting anyone outside the project needs team authorisation first.** `docs/charter.md` requires a concrete authorisation for applications and messages to prospective sponsors, and this list extends that to every item below that says to ask, email, confirm with or apply to an outside body, whether or not the item repeats it. An application also needs an authorised applicant (item 171).
+
+Total: 238 items.
 
 ## A. Org types: which host or entity, in which country (55)
 
@@ -83,7 +85,7 @@ Supports the consequences and order-of-operations item.
 - **65.** [type: risk] A foreign entity does not by itself make the project "international": each country form needs a locally resident core (Qld secretary, 2 AU directors, 7 German founders, Icelandic kennitalas) — consequences item — the vote should not assume "build a house abroad" is easy for a US-led group — research document, section 5
 - **66.** [type: open-question] Does Open Source Europe (Belgium) give donors in NL, DE or IS any tax relief (EU/EEA cross-border rules), and can it pay contributors in the UK/AU? — fiscal-host team / consequences item — the only non-US "rent a room" option in the repo — open-source-europe-fiscal-host-addendum.md:50-54
 - **67.** [type: open-question] Personal tax/reporting for a resident serving on a US nonprofit board (honoraria, foreign-entity notices such as German § 138(2) AO, place of management if a majority sit in one country) — consequences item / lawyer item — member protection
-- **68.** [type: action] Tell members in all five countries plainly: gifts to a US 501(c)(3) or US fiscal host get no tax relief at home — sustainability team / voting-tool item — sets donor expectations — gov.uk restriction page; ATO gifts page; § 10b EStG
+- **68.** [type: action] Tell members how gifts to a US 501(c)(3) or US fiscal host are treated at home: no tax relief in the UK and Germany (VERIFIED); probably none in Australia (SECONDARY), Iceland and the Netherlands (UNSURE). Do not state the last three as settled until items 54, 123, 137 and 201 are closed — sustainability team / voting-tool item — sets donor expectations — gov.uk restriction page; ATO gifts page; § 10b EStG
 - **69.** [type: open-question] Germany: US-Germany treaty charity article and Transnational Giving Europe route not verified — sustainability team — donor relief — Note: partly answered. Giving Europe (formerly Transnational Giving Europe) needs the recipient to be a charity in a partner country; a US body cannot receive through it. The US-Germany treaty point is still open.
 - **70.** [type: action] Before joining any host, put the GitHub org, domains and the Pick Your AI name under a community-controlled account, and record who registered and who holds each — sustainability team — this makes any later exit cheap — ip-stewardship-register.md:47-50
 - **71.** [type: risk] Moving funds between a 501(c)(3) host and a 501(c)(6) host (OSC) may be restricted — organisation-types item — avoids stranded money — blog.opencollective.com OCF statement
@@ -106,7 +108,7 @@ Supports the consequences and order-of-operations item.
 - **88.** [type: next-check] UK: fetch HMRC Gift Aid guidance and the 2024 legislation to quote that gifts to non-UK charities (incl. US 501(c)(3)) get no UK relief — consequences item / sustainability team — confirms the no-relief claim for the vote
 - **89.** [type: open-question] Order-of-operations hypothesis to test: (a) host with a short notice and non-US successor allowed, (b) IP/domains stay with the community, (c) keep host balances low, (d) form the own entity only when a real need or a funder requires it, and ask the host for a written exit/transfer plan up front — consequences item — turns the exit findings into an order of operations
 
-## C. Lawyer: questions for one, and how to get one (81)
+## C. Lawyer: questions for one, and how to get one (80)
 
 Supports the lawyer item, including everything flagged as needing a lawyer or tax adviser.
 
@@ -131,7 +133,7 @@ Supports the lawyer item, including everything flagged as needing a lawyer or ta
 - **108.** [type: open-question] Will PYA ever send money abroad (stipends, grants to foreign groups)? That changes Form 1023 answers (line 9b) and adds control-and-discretion duties. — lawyer item — https://www.irs.gov/instructions/i1023
 - **109.** [type: risk] FinCEN BOI still applies to foreign-formed entities registered in a US state. This is relevant only if PYA ever used a non-US entity with a US registration. — lawyer item — https://www.fincen.gov/boi
 - **110.** [type: next-check] Tax treatment of a state nonprofit corporation before recognition (Form 1120?) and of LLCs owned by a 501(c)(3). — lawyer item — p557 lines 1389-1395; i1023 lines 579-583
-- **111.** [type: open-question] Not verified: the 21% corporate rate, PBC mechanics beyond §362(a), US filing duties for non-US LLC members, and the expenditure-responsibility rule for grants to businesses. — lawyer / international tax item — general knowledge only
+- **111.** [type: open-question] Not verified: the 21% corporate rate, PBC mechanics beyond §362(a), US filing duties for non-US LLC members, and the expenditure-responsibility rule for grants to businesses. — lawyer / international tax item — non-US members may face unexpected filing or compliance costs — general knowledge only
 - **112.** [type: open-question] Is the United States a "designated state" for foreign ANBI status? — lawyer item — if yes, a US 501(c)(3) could apply for ANBI and Dutch donors would get relief — Belastingdienst PBO apply page
 - **113.** [type: open-question] Does "open-source AI tooling and education" qualify as charitable/public-benefit in each country (UK Charity Commission; Iceland tax list purposes; NL algemeen nut; ACNC advancing education; § 52 AO Nr. 7/Nr. 1)? — lawyer item — without it no local donor relief anywhere
 - **114.** [type: risk] Place-of-management: if most decision-makers of a US entity live in one other country, that country could treat the entity as managed there; keep a US majority or spread the board — lawyer item — affects board design for "build a house" — ATO PCG 2018/9 (SECONDARY)
@@ -185,7 +187,6 @@ Supports the lawyer item, including everything flagged as needing a lawyer or ta
 - **162.** [type: next-check] Read the Colvin text on fiscal sponsorship models directly (see also item 96) — lawyer item — the Model A description rests on secondary summaries — https://fiscalsponsorship.com/the-models-summary/
 - **163.** [type: next-check] Ohio officers rule (ORC 1702.34): whether two or more offices may be held by one person. Source was 2017 Justia copy (SECONDARY); confirm on codes.ohio.gov. — lawyer item — matters for a board of three with few members
 - **164.** [type: open-question] Do foreign directors/members or activities abroad affect the full Form 1023 review beyond what Q1 (receipts) already covers? The 1023 form Part IV asks about grants to foreign organisations (line 9b) and foreign-country questions (lines 10a–c); are there other scrutiny triggers? — lawyer item — could affect framing of board composition and foreign-grant plans
-- **165.** [type: open-question] Verify (don't assume): 21% corporate income tax rate for C-corps, public-benefit-corporation (PBC) mechanics beyond 8 Del. C. §362(a), US tax filing duties for non-US LLC members, and the expenditure-responsibility rule for foundation grants to non-(c)(3) entities. — lawyer / international tax item — non-US members (UK, Iceland, Netherlands, Australia) may face unanticipated filing or compliance costs
 - **166.** [type: assumption] This research assumed the nonprofit route uses Form 1023 and a US-state nonprofit corporation, and that Delaware statute 8 Del. C. ch. 1 applies to for-profit business corporations, not nonprofit non-stock corporations. This was not verified against Delaware nonprofit formation rules. — lawyer item — if Delaware nonprofit rules differ, state choice reasoning might shift
 - **167.** [type: next-check] Iceland: audit thresholds and whether lay "skoðunarmenn" (lay examiners) suffice for an association of this size — lawyer item — annual cost
 - **168.** [type: action] Iceland: assumptions to confirm: fee page is undated (assumed 2026); Acts 33/1999 and 19/1988 not read; whole act not read, only arts. 1-24, 28, 30; worldwide taxation of residents is general knowledge — lawyer item
@@ -256,7 +257,7 @@ Mostly for the sustainability team.
 - **226.** [type: open-question] When the Godot Foundation became "fully operational" (July 2023?) is not consistent across sources. Don't quote a date at the meeting — sustainability team — godotengine.org posts
 - **227.** [type: open-question] Optional extra cases not established: Apache Incubator trademark handling; Inkscape, Homebrew and Outreachy host moves — sustainability team
 - **228.** [type: next-check] GitHub Sponsors: supported payout regions for IS, UK, NL and DE, and who is merchant of record — sustainability team (#33) — docs.github.com/en/sponsors
-- **229.** [type: action] Time-critical: the Catalyst Fund closes 31 Dec 2026 and NLnet on 3 Jan 2027, both before the 25 Jan meeting. Both accept informal teams, so decide now whether to apply without an entity — sustainability team — researchsoftwarecatalyst.fund/apply; nlnet.nl
+- **229.** [type: action] Time-critical: the Catalyst Fund closes 31 Dec 2026 and NLnet on 3 Jan 2027, both before the 25 Jan meeting. Both accept informal teams, so decide now whether to apply without an entity, and who is authorised to apply (item 171) — sustainability team — researchsoftwarecatalyst.fund/apply; nlnet.nl
 - **230.** [type: risk] NLnet's European dimension requires at least 60% of funds to go to people in Horizon-eligible countries. The UK, IS, NL, AU and DE are on the list; the US is not — sustainability team — the budget split must favour non-US members — https://nlnet.nl/NGI0/european-dimension/
 - **231.** [type: open-question] Can the Sovereign Tech Agency fund an unincorporated or hosted project? — sustainability team — https://sovereign.tech/faq
 - **232.** [type: open-question] Assumption: the repo's funder dates, checked 2026-12-08 to 12-14, are still current — sustainability team — repo docs/funding

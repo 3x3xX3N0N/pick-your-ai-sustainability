@@ -2,7 +2,7 @@
 
 Date checked for all web sources: 21 December 2026. **This is general research, not legal or tax advice.**
 Status tags: VERIFIED = the primary source was read; SECONDARY = a summary, law-firm page, archive-only or
-repo restatement; UNSURE = not established. Every open point is in [the follow-up list](org-formation-follow-ups-2026-12.md) (239 items); "follow-up N" below is an item there.
+repo restatement; UNSURE = not established. Every open point is in [the follow-up list](org-formation-follow-ups-2026-12.md) (238 items); "follow-up N" below is an item there.
 
 ## 1. Verdict
 
@@ -102,7 +102,7 @@ Builds on sustainability issue #185 and PR #146. One correction is pending in `c
 Nevada's minimum number of directors as Unknown, and NRS 82.196 sets it at 1 (follow-up 215). The Ohio fees still
 need a live check (follow-up 216).
 
-| | Nevada | Ohio | Delaware | Wyoming |
+| | Nevada | Ohio | Delaware (rules UNSURE, see note) | Wyoming |
 |---|---|---|---|---|
 | Filing fee (USD) | 50 + 50 initial list | 99 | 109 | 50 |
 | Yearly state fee (USD) | 50 | 25 once every 5 years | 25 | 25 |
@@ -112,7 +112,9 @@ need a live check (follow-up 216).
 
 Sources: NRS chapter 82; ORC chapter 1702 and Ohio Secretary of State (archive copy); Delaware fee schedule
 (archive copy) and 8 Del. C. section 141; Wyoming Secretary of State fee sheet and W.S. 17-19 (VERIFIED except
-Ohio and Delaware fees, which are SECONDARY: they could not be re-read live).
+Ohio and Delaware fees, which are SECONDARY: they could not be re-read live). The Delaware director and written-consent rows are UNSURE for a nonprofit: they
+come from the general corporation law, and how it applies to nonstock corporations is not confirmed
+(follow-ups 166 and 198).
 
 - **Which state:** the one where the organisation is actually run. Forming elsewhere adds a second
   registration there. Ohio is the cheapest only if the organisation is run from Ohio.
@@ -143,8 +145,8 @@ Ohio and Delaware fees, which are SECONDARY: they could not be re-read live).
 | Australia (Queensland) | Incorporated association | AUD 190.20 (SECONDARY) | 7 members and a Queensland-resident secretary (SECONDARY); company route needs 2 Australian-resident directors (SECONDARY) | only with DGR status, which is hard to get (SECONDARY); all Australian figures need a direct read (follow-ups 38 and 43) |
 | Germany | Registered association (e.V.) | EUR 75 + notary | 7 founding members (VERIFIED), German seat | only for German/EU-equivalent bodies; open source is not a listed charitable purpose (VERIFIED) |
 
-- **Donors in all five countries get no home tax relief for gifts to a US charity or US host** (UK and Germany
-  VERIFIED in official text; Australia SECONDARY, archive copy; Iceland and the Netherlands very likely).
+- **Expect no home tax relief in any of the five countries for gifts to a US charity or US host** (UK and Germany
+  VERIFIED in official text; Australia SECONDARY, archive copy; Iceland and the Netherlands very likely but UNSURE; follow-ups 54, 123, 137 and 201).
 - **A foreign entity does not by itself "include" international members.** Each form needs a local core of
   people willing to sign and serve. The UK is the easiest for a spread-out group; Australia and Germany the hardest.
 - **No country confirms that open-source AI education qualifies for charitable status.** Lawyer question everywhere.
