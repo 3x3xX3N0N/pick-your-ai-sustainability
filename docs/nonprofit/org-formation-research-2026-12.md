@@ -181,7 +181,8 @@ This is the "what order gives the widest coverage" question.
 
 **Recommended order**
 1. Rent a room whose exit keeps the country open (Open Source Europe or OSC). Add a US charity host only when
-   a US grant needs one, and spend that balance down.
+   a US grant needs one, and spend that balance down. Using two hosts
+   at once is unconfirmed: no precedent was found (follow-up 79), so ask both hosts before relying on it.
 2. Apply for the grants that need no entity.
 3. Build a house when a trigger is hit, in the country the trigger points to. Put the trigger on the ballot,
    for example: "a named funder requires our own entity" or "yearly donations from one country pass an amount

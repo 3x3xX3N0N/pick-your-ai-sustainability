@@ -40,7 +40,7 @@ Supports the organisation-types item.
 - **25.** [type: risk] Ohio requires an Ohio principal office and an Ohio agent. NV and WY need an in-state agent too (commercial, about USD 99-199/yr) if no member lives there. — sustainability team — ORC 1702.04/.06; NRS 82.193; W.S. 17-19-501
 - **26.** [type: next-check] Ask a named bank plus Mercury, Relay and Wise Business about onboarding a US nonprofit whose directors live abroad: restricted countries, US-person signers, branch presence. — sustainability team — https://support.mercury.com/hc/en-us/articles/28770467511060 (SECONDARY)
 - **27.** [type: action] Brief members before the vote: a for-profit cannot simply "apply" to be a 501(c)(3); state incorporation and federal exemption are separate steps. — sustainability team — i1023.pdf; Pub. 557
-- **28.** [type: open-question] Form 8976 fee: not on IRS pages (recollection USD 50, UNSURE). Can a (c)(6) operate without applying? — organisation-types item / lawyer item — p557
+- **28.** [type: open-question] Can a (c)(6) operate without applying? (For the Form 1024 and 8976 fees, see item 248.) — organisation-types item / lawyer item — p557
 - **29.** [type: action] Ask each non-US member group (UK, IS, NL, AU, DE) whether 3-7 of them would actually serve as founders/trustees locally; without that, foreign homes drop off the shortlist — sustainability team — decides whether any country row is live
 - **30.** [type: open-question] Local bank accounts for an entity with foreign-resident officers (UK, NL, IS, AU, DE) — sustainability team — every registration needs a bank account early
 - **31.** [type: next-check] UK: read CC22a and CIO model constitutions; confirm CIO has no fee and 2026 timings; confirm accounting thresholds (from search summaries) — sustainability team — yearly workload — gov.uk
@@ -48,7 +48,7 @@ Supports the organisation-types item.
 - **33.** [type: next-check] UK: confirm no Companies House-style identity verification for CIO trustees; Scotland (OSCR/SCIO) and NI regimes not checked — sustainability team — only if a member lives there
 - **34.** [type: open-question] Iceland: can non-residents get a kennitala and open a bank account remotely? — organisation-types item — practical blocker — skatturinn gjaldskra
 - **35.** [type: risk] Iceland: tax-list deadline is 1 Nov; an entity formed in 2027 likely waits for the 2027 round; Skatturinn delay notice (10 Dec 2026) — sustainability team — timing of donor relief — skatturinn.is
-- **36.** [type: next-check] Iceland: cross-border register (Act 119/2019) scope and fee; audit thresholds — organisation-types item
+- **36.** [type: next-check] Iceland: cross-border register (Act 119/2019) scope and fee (for audit thresholds, see item 167) — organisation-types item
 - **37.** [type: risk] NL: KvK pages disagree on notary cost (500-1,000 vs 500-1,500); quote as ranges — sustainability team
 - **38.** [type: next-check] Australia: re-read Qld Act/Regulation s15, s201A, ACNC fee and timing in full (only search extracts were read) — sustainability team — all AU rows SECONDARY
 - **39.** [type: open-question] Australia: how many members are in Queensland and would 7 join; confirm 2026-27 Qld fees — sustainability team
@@ -67,7 +67,7 @@ Supports the organisation-types item.
 - **52.** [type: risk] Model C needs PYA to be a separate legal entity, which it is not. Only Model A-style hosting is realistic now — organisation-types item — avoids a wrong assumption at the vote — https://fiscalsponsorship.com/the-models-summary/
 - **53.** [type: action] Prepare a one-page comparison for 2027-01-25 that pairs HCB (7%) with the open-source specialists already in the repo (OSC 10%, SPI 5%, SFC 10%) — sustainability team — shows the "rent" option's price range in one place — fiscal-sponsorship-comparison.md:40
 - **54.** [type: next-check] Netherlands: read the Belastingdienst ANBI donor-relief page (giftenaftrek thresholds, periodic-gift rule, corporate relief) — organisation-types item — needed to say what Dutch donors gain
-- **55.** [type: open-question] Which fiscal hosts will accept applicants who are mostly outside the US, and whether a project can hold collectives under both a US and an EU host — organisation-types item — decides how members in the UK, EU and AU are covered
+- **55.** [type: open-question] Which fiscal hosts will accept applicants who are mostly outside the US (for two hosts at once, see item 79) — organisation-types item — decides how members in the UK, EU and AU are covered
 
 ## B. Consequences and order of operations (34)
 
@@ -129,7 +129,7 @@ Supports the lawyer item, including everything flagged as needing a lawyer or ta
 - **104.** [type: open-question] Nevada agent address rule (NRS 78.090/78.097) and the NRS 82A charity-registration fee are not confirmed. — lawyer item / sustainability team — nrs-082a.html
 - **105.** [type: open-question] Do Delaware and Wyoming require charity solicitation registration? Not checked at a primary source. — lawyer item — NASCO survey
 - **106.** [type: risk] Online donation pages may trigger registration in about 40 states; the counts are from 2014-2022. This could cost more than formation. Confirm with the current NASCO survey. — lawyer item — https://www.nasconet.org/wp-content/uploads/2022/10/NASCO-State-Charities-Registration-Survey-Oct-2022.pdf
-- **107.** [type: next-check] Not yet read: WY 17-28 agent rules, NV/DE foreign-nonprofit fees, Ohio ORC 1702.34 on officers (only a 2017 copy seen), DE officer rules (§142). — lawyer item — statutes cited
+- **107.** [type: next-check] Not yet read: WY 17-28 agent rules, NV/DE foreign-nonprofit fees, DE officer rules (§142). For Ohio officers, see item 163. — lawyer item — statutes cited
 - **108.** [type: open-question] Will PYA ever send money abroad (stipends, grants to foreign groups)? That changes Form 1023 answers (line 9b) and adds control-and-discretion duties. — lawyer item — https://www.irs.gov/instructions/i1023
 - **109.** [type: risk] FinCEN BOI still applies to foreign-formed entities registered in a US state. This is relevant only if PYA ever used a non-US entity with a US registration. — lawyer item — https://www.fincen.gov/boi
 - **110.** [type: next-check] Tax treatment of a state nonprofit corporation before recognition (Form 1120?) and of LLCs owned by a 501(c)(3). — lawyer item — p557 lines 1389-1395; i1023 lines 579-583
