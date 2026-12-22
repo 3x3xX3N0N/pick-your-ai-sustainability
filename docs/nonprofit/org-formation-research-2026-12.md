@@ -29,7 +29,8 @@ In plain words:
    members live. Members anywhere can take part under any of the paths.
 5. **Building our own US nonprofit is cheap in fees but not in work.** About USD 700 in government fees in
    year 0 (formed and run in one state), most IRS decisions within about 6 months, plus a lawyer's review,
-   yearly filings, a board, a bank account and in practice one US-resident officer. Non-US directors are allowed.
+   yearly filings, a board, a bank account and in practice one US-resident officer. No bar on
+   non-US directors was found (Delaware's nonprofit rules unconfirmed, follow-up 166).
 6. **The grants closest to us need no entity at all.** NLnet and the Research Software Catalyst Fund both accept
    informal teams. Their deadlines (3 January 2027 and 31 December 2026) fall before the vote. The Catalyst
    Fund excludes companies, which is one concrete cost of "open a shop".
@@ -47,7 +48,7 @@ The second assumption is that a host accepts us; nobody has asked one yet.
 |---|---|---|---|---|
 | **Tent** (stay a volunteer project) | 0 | Now | Anyone can volunteer. Can still apply to NLnet and the Catalyst Fund as an informal team (VERIFIED). | Nobody can hold pooled money or sign anything. No donor tax relief anywhere. Votes have social force only. Personal liability of an unincorporated group was not researched (UNSURE). |
 | **Rent a room** (fiscal host) | No setup fee. 5% (SPI), 7% (HCB), 8-10% (Open Source Europe), 10% (OSC, SFC) of money coming in, plus payment-processor and currency costs (headline rates VERIFIED; hosts define the fee base differently, and OSC's is unresolved: follow-ups 5 and 19). On a USD 50,000 grant: 2,500 / 3,500 / 5,000 / 5,000. | Open Source Europe about a week; HCB 2-5 business days; OSC days; SPI a board vote at a monthly meeting plus up to 60 days; SFC "many months" and wants about a year of history (VERIFIED from each host's pages). | Hosts take international projects. OSC and HCB document payouts to people abroad. Donor tax relief only for US donors, and only with a US charity host. Open Source Europe is in the EU; its donor relief outside US foundations is unconfirmed. | The host legally owns the money and has the final say; a community vote is a request. Exit limits: US charity hosts release money only to a US 501(c)(3) (VERIFIED). Host law and dispute terms apply (California + arbitration for OSC, New York for SFC). Hosts can close: Open Collective Foundation gave about 7 months in 2024. |
-| **Build a house** (own nonprofit; US figures) | State filing USD 50-109 (Nevada and Wyoming VERIFIED; Ohio and Delaware SECONDARY, archive copies); IRS USD 600 (full Form 1023) or 275 (1023-EZ, only if receipts stay under USD 50,000 a year) (VERIFIED); about USD 699 in year 0 if formed and run in Ohio (SECONDARY, because the Ohio fee comes from an archived official page). Lawyer about USD 1,000-3,000 (SECONDARY). Registered agent about USD 99-199 a year if no member lives in the state (SECONDARY). | State filing: not researched in days. IRS: 80% of full applications decided within 191 days, 1023-EZ within 22 days (VERIFIED). Exemption counts back to formation if filed within 27 months. Real projects took 11-17 months to go from a host to their own foundation. | Non-US directors and members are allowed (VERIFIED absence of any bar in the IRS form and NV/DE/WY statutes). Practical friction: EIN, bank checks and IRS mail work far better with one US-resident officer. Donors outside the US get no relief. Affiliates abroad are separate entities. | Assets are locked to charitable use for good. Yearly filings (status is revoked after 3 missed years). A board with legal duties. The home country is hard to change: "moving" means a new entity plus an asset transfer. The community keeps a legal vote only if the bylaws create members. |
+| **Build a house** (own nonprofit; US figures) | State filing USD 50-109 (Nevada and Wyoming VERIFIED; Ohio and Delaware SECONDARY, archive copies); IRS USD 600 (full Form 1023) or 275 (1023-EZ) (fees VERIFIED). The 1023-EZ needs receipts under USD 50,000 a year, and the list of barred organisation types is still unread, so do not count on it (UNSURE, follow-up 102); about USD 699 in year 0 if formed and run in Ohio (SECONDARY, because the Ohio fee comes from an archived official page). Lawyer about USD 1,000-3,000 (SECONDARY). Registered agent about USD 99-199 a year if no member lives in the state (SECONDARY). | State filing: not researched in days. IRS: 80% of full applications decided within 191 days, 1023-EZ within 22 days (VERIFIED). Exemption counts back to formation if filed within 27 months. Real projects took 11-17 months to go from a host to their own foundation. | No bar on non-US directors or members in the IRS form or the Nevada and Wyoming statutes (VERIFIED); Delaware is UNSURE for a nonprofit (follow-up 166). Practical friction: EIN, bank checks and IRS mail work far better with one US-resident officer. Donors outside the US get no relief. Affiliates abroad are separate entities. | Assets are locked to charitable use for good. Yearly filings (status is revoked after 3 missed years). A board with legal duties. The home country is hard to change: "moving" means a new entity plus an asset transfer. The community keeps a legal vote only if the bylaws create members. |
 | **Open a shop** (business) | Similar state fees; not researched in depth. | Fast. | Awkward for non-US owners (UNSURE). | No tax deduction for donors anywhere. Excluded from the Catalyst Fund ("Not LLCs, companies, or other for-profit organisations", VERIFIED). Creates owners. A for-profit cannot simply "apply" to become a 501(c)(3); and charity money can never later move into a business. |
 
 Building outside the US is covered in section 5.
@@ -98,8 +99,9 @@ a dispute stalls everything. Treat it as a tiny, documented bridge at most. A la
 
 ## 4. Build a house in the United States
 
-Builds on sustainability issue #185 and PR #146. One correction is pending in `ces-2027-jurisdiction-brief.md`: it lists
-Nevada's minimum number of directors as Unknown, and NRS 82.196 sets it at 1 (follow-up 215). The Ohio fees still
+Builds on sustainability issue #185 and PR #146. Follow-up 215 lists the updates pending in
+`ces-2027-jurisdiction-brief.md`; the main one is Nevada's minimum number of directors, which the brief lists as
+Unknown and NRS 82.196 sets at 1. The Ohio fees still
 need a live check (follow-up 216).
 
 | | Nevada | Ohio | Delaware (rules UNSURE, see note) | Wyoming |
@@ -114,15 +116,16 @@ Sources: NRS chapter 82; ORC chapter 1702 and Ohio Secretary of State (archive c
 (archive copy) and 8 Del. C. section 141; Wyoming Secretary of State fee sheet and W.S. 17-19 (VERIFIED except
 Ohio and Delaware fees, which are SECONDARY: they could not be re-read live). The Delaware director and written-consent rows are UNSURE for a nonprofit: they
 come from the general corporation law, and how it applies to nonstock corporations is not confirmed
-(follow-ups 166 and 198).
+(follow-ups 166 and 198). Its USD 25 yearly fee assumes "exempt corporation" status, also unconfirmed (follow-up 103).
 
 - **Which state:** the one where the organisation is actually run. Forming elsewhere adds a second
   registration there. Ohio is the cheapest only if the organisation is run from Ohio.
 - **IRS route:** plan on the full Form 1023 (USD 600; 80% decided within 191 days). The short form is closed if
-  receipts are expected above USD 50,000 in any of the first 3 years. Neither form asks about foreign directors.
+  receipts are expected above USD 50,000 in any of the first 3 years, and
+  some organisation types are barred from it (not yet read, follow-up 102). Neither form asks about foreign directors.
 - **Dissolution clause:** the articles must send leftover assets to another
   exempt purpose or to government. The IRS publishes sample wording.
-- **Foreign directors:** allowed. Friction is practical: the online EIN application needs a US tax number, banks
+- **Foreign directors:** no bar found (Delaware unconfirmed, follow-up 166). Friction is practical: the online EIN application needs a US tax number, banks
   must verify a control person, and the short form needs a US mailing address.
 - **Open source at the IRS:** past applicants were questioned on whether companies benefit (Yorba Foundation,
   denied 2014; SECONDARY). Frame the purpose as public education, not a product.
